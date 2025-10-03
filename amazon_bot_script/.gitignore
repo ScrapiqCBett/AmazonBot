@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+
+# Virtual environment
+.venv/
+
+# IDE configs
+.idea/
+.vscode/
+
+# Sensitive data
+config.json
+cookies.json
